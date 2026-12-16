@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Sytras</title>
+    <item>
+      <title>Sytras 0.3.0</title>
+      <sparkle:version>300</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Wed, 16 Dec 2026 04:57:15 +0000</pubDate>
+      <sparkle:releaseNotesLink>https://github.com/N4ena/Sytras-releases/releases/tag/v0.3.0</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/N4ena/Sytras-releases/releases/download/v0.3.0/Sytras-Mac.zip"
+        sparkle:edSignature="y09jCyAjNN7pO0Ow/DlXTVPs15b2QFBdNoKkHYL8nP+EPYduIA6KnmoMNv0LxAkllQjv9FfGUMvOCgsQWj1PBw=="
+        length="13569407" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>

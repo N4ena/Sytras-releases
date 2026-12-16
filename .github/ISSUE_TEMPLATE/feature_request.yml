@@ -1,0 +1,19 @@
+name: Feature request / 機能の要望
+description: Suggest something new or an improvement. / 追加や改善の提案。
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to do? / 何をしたいですか
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea / こうなると良いという案
+  - type: dropdown
+    id: os
+    attributes:
+      label: OS
+      options: [Mac, Windows, Both / 両方]

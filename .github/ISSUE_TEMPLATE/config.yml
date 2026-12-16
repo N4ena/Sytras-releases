@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Latest release / 最新版のダウンロード
+    url: https://github.com/N4ena/Sytras-releases/releases/latest
+    about: Please check the problem still happens on the latest version. / 最新版でも起きるか確認してください。
