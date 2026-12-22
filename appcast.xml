@@ -3,15 +3,15 @@
   <channel>
     <title>Sytras</title>
     <item>
-      <title>Sytras 0.3.1</title>
-      <sparkle:version>301</sparkle:version>
-      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+      <title>Sytras 0.3.2</title>
+      <sparkle:version>302</sparkle:version>
+      <sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Tue, 22 Dec 2026 13:53:59 +0000</pubDate>
-      <sparkle:releaseNotesLink>https://github.com/N4ena/Sytras-releases/releases/tag/v0.3.1</sparkle:releaseNotesLink>
-      <enclosure url="https://github.com/N4ena/Sytras-releases/releases/download/v0.3.1/Sytras-Mac.zip"
-        sparkle:edSignature="vC4VzOfdo3yd588JHB3mQG/fV420HKznp66KAfaCGPRMi4bTeZXp4rmlq35WYwF0qSpG0cv6vOhYGDoDhPh6Cw=="
-        length="13569558" type="application/octet-stream"/>
+      <pubDate>Tue, 22 Dec 2026 15:00:06 +0000</pubDate>
+      <sparkle:releaseNotesLink>https://github.com/N4ena/Sytras-releases/releases/tag/v0.3.2</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/N4ena/Sytras-releases/releases/download/v0.3.2/Sytras-Mac.zip"
+        sparkle:edSignature="dgNbDKPu419sSVrf9AoESLxtsQcWc/xeZYTGWMQ7D7ENKjug2ouUoz6rdeKmXeFIzWj1qOucy+buARmsW147Cg=="
+        length="13569785" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
