@@ -20,6 +20,8 @@ Start a room, send your friends the 6-digit code, and everyone hears the same so
 
 ![Highlights: the biggest hit, top artists, and the songs that were played](images/highlights-en.png)
 
+![Sytras on Windows, in the same room as people on a Mac](images/home-windows-en.png)
+
 ## How it works
 
 Sytras does not send any audio. Everyone plays the music in their own Apple Music app, and Sytras keeps the song and playback position in sync.
